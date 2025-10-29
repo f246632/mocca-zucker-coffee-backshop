@@ -1,0 +1,33 @@
+{
+  "google_rating": "4.6/5",
+  "total_reviews": "61",
+  "source": "Google Maps & Restaurant Guru",
+  "reviews": [
+    {
+      "author": "Customer Review",
+      "rating": 5,
+      "text": "Lovely service, very understanding with very good prices and tasty food. Highly recommend!",
+      "date": "2024"
+    },
+    {
+      "author": "Local Visitor",
+      "rating": 5,
+      "text": "Truly lovely people, cosy place. The baklava is absolutely delicious. Perfect spot for breakfast or lunch.",
+      "date": "2024"
+    },
+    {
+      "author": "Berlin Resident",
+      "rating": 5,
+      "text": "Great neighborhood bakery with fresh pastries and excellent coffee. The staff is always friendly and welcoming.",
+      "date": "2024"
+    }
+  ],
+  "highlights": [
+    "Freshly baked pastries",
+    "Aromatic coffee",
+    "Sweet treats",
+    "Friendly service",
+    "Good prices",
+    "Cosy atmosphere"
+  ]
+}

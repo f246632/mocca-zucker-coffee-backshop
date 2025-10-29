@@ -1,0 +1,123 @@
+{
+  "categories": [
+    {
+      "name": "Coffee & Beverages",
+      "items": [
+        {
+          "name": "Espresso",
+          "description": "Strong Italian espresso",
+          "price": "€2.50"
+        },
+        {
+          "name": "Cappuccino",
+          "description": "Classic cappuccino with velvety milk foam",
+          "price": "€3.50"
+        },
+        {
+          "name": "Latte Macchiato",
+          "description": "Layered coffee with steamed milk",
+          "price": "€3.80"
+        },
+        {
+          "name": "Turkish Coffee",
+          "description": "Traditional Turkish coffee",
+          "price": "€3.00"
+        },
+        {
+          "name": "Tea Selection",
+          "description": "Various tea selections",
+          "price": "€2.50"
+        }
+      ]
+    },
+    {
+      "name": "Fresh Bakery",
+      "items": [
+        {
+          "name": "Croissant",
+          "description": "Buttery French croissant",
+          "price": "€2.00"
+        },
+        {
+          "name": "Brötchen",
+          "description": "Fresh German bread rolls",
+          "price": "€0.80"
+        },
+        {
+          "name": "Pretzel",
+          "description": "Traditional German pretzel",
+          "price": "€1.50"
+        },
+        {
+          "name": "Sweet Pastries",
+          "description": "Daily fresh sweet pastries",
+          "price": "from €2.50"
+        }
+      ]
+    },
+    {
+      "name": "Breakfast & Snacks",
+      "items": [
+        {
+          "name": "Menemen",
+          "description": "Turkish scrambled eggs with vegetables",
+          "price": "€6.50"
+        },
+        {
+          "name": "Omelette",
+          "description": "Fresh omelette with choice of fillings",
+          "price": "€5.50"
+        },
+        {
+          "name": "Börek",
+          "description": "Turkish savory pastry",
+          "price": "€3.50"
+        },
+        {
+          "name": "Pies",
+          "description": "Homemade savory pies",
+          "price": "€4.00"
+        }
+      ]
+    },
+    {
+      "name": "Sweet Treats",
+      "items": [
+        {
+          "name": "Baklava",
+          "description": "Traditional Turkish baklava with pistachios",
+          "price": "€3.50",
+          "highlight": true
+        },
+        {
+          "name": "Cakes",
+          "description": "Daily selection of fresh cakes",
+          "price": "€3.80"
+        },
+        {
+          "name": "Fruitcake",
+          "description": "Homemade fruitcake",
+          "price": "€3.50"
+        }
+      ]
+    }
+  ],
+  "specialties": [
+    "Baklava",
+    "Menemen",
+    "Turkish Coffee",
+    "Fresh Daily Pastries"
+  ],
+  "dietary_options": [
+    "Vegetarian options available",
+    "Fresh daily bakery",
+    "Traditional Turkish specialties"
+  ],
+  "services": [
+    "Dine-in",
+    "Takeaway",
+    "Delivery service",
+    "Wheelchair-accessible entrance",
+    "Too Good To Go partner"
+  ]
+}
